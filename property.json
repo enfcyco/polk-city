@@ -3,7 +3,7 @@
   "city": "Polk City",
   "state": "Iowa",
   "postalCode": "50226",
-  "status": "",
+  "status": "For Sale",
   "price": "$535,000",
   "propertyType": "Single-family, 2-story frame",
   "bedrooms": "4 above grade + 1 below grade",
@@ -12,7 +12,7 @@
   "finishedBasementSquareFeet": 600,
   "lotSize": "0.366 acres",
   "yearBuilt": "2007",
-  "parking": "692 sq ft frame garage",
+  "parking": "3 stall 692 sq ft garage",
   "description": "",
   "features": [
     "Air conditioning and furnace replaced in 2021",
