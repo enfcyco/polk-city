@@ -3,6 +3,13 @@ const formatNumber = (value) => {
   return Number.isFinite(parsed) ? parsed.toLocaleString("en-US") : value;
 };
 
+const formatCurrency = (value) =>
+  new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0,
+  }).format(value);
+
 const setText = (selector, value, fallback) => {
   document.querySelectorAll(selector).forEach((element) => {
     element.textContent = value || fallback || element.dataset.fallback || "";
@@ -49,6 +56,27 @@ const renderContact = (property) => {
   link.hidden = false;
 };
 
+const renderAssessment = (assessment) => {
+  if (!assessment || !assessment.history?.length) return;
+
+  const history = document.querySelector("[data-assessment-history]");
+  assessment.history.forEach((record) => {
+    const row = document.createElement("tr");
+    [record.year, record.landValue, record.dwellingValue, record.improvementValue,
+      record.exemptionAmount, record.totalValue].forEach((value, index) => {
+      const cell = document.createElement("td");
+      cell.textContent = index === 0 ? value : formatCurrency(value);
+      row.append(cell);
+    });
+    history.append(row);
+  });
+
+  document.querySelector("[data-assessment-as-of]").textContent = assessment.asOf;
+  document.querySelector("[data-taxes-payable]").textContent = assessment.taxesPayable;
+  document.querySelector("[data-assessment-source]").href = assessment.sourceUrl;
+  document.querySelector("[data-assessment]").hidden = false;
+};
+
 fetch("./property.json")
   .then((response) => {
     if (!response.ok) throw new Error(`Could not load property details (${response.status}).`);
@@ -76,6 +104,7 @@ fetch("./property.json")
     renderPhotos(property.photos || []);
     renderFeatures(property.features || []);
     renderContact(property);
+    renderAssessment(property.assessment);
   })
   .catch((error) => {
     console.error("Unable to load property details:", error);

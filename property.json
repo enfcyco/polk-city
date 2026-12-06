@@ -5,19 +5,52 @@
   "postalCode": "50226",
   "status": "",
   "price": "",
-  "propertyType": "Residential",
-  "bedrooms": "",
-  "bathrooms": "",
-  "squareFeet": "",
+  "propertyType": "Single-family, 2-story frame",
+  "bedrooms": "4 above grade + 1 below grade",
+  "bathrooms": "3 full + 1 half",
+  "squareFeet": 2332,
   "lotSize": "0.366 acres",
-  "yearBuilt": "",
-  "parking": "",
+  "yearBuilt": "2007",
+  "parking": "692 sq ft frame garage",
   "description": "",
   "features": [
     "Air conditioning and furnace replaced in 2021",
-    "Roof replaced in 2021"
+    "Roof replaced in 2021",
+    "Full basement with 600 sq ft finished walk-out living area",
+    "Gas forced-air heating and air conditioning",
+    "346 sq ft concrete patio",
+    "Prefab fireplace",
+    "Poured-concrete foundation and vinyl siding"
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "images/assessor-property-sketch.png",
+      "alt": "County assessor sketch showing the home's footprint, garage, porches, and dimensions"
+    }
+  ],
+  "assessment": {
+    "sourceUrl": "https://polk.iowaassessors.com/parcel/1ce29804e4f574f682df18860ad3829a",
+    "asOf": "January 1, 2026",
+    "taxesPayable": "September 2027 and March 2028",
+    "history": [
+      {
+        "year": 2026,
+        "landValue": 94100,
+        "dwellingValue": 432800,
+        "improvementValue": 0,
+        "exemptionAmount": 0,
+        "totalValue": 526900
+      },
+      {
+        "year": 2025,
+        "landValue": 94100,
+        "dwellingValue": 432800,
+        "improvementValue": 0,
+        "exemptionAmount": 0,
+        "totalValue": 526900
+      }
+    ]
+  },
   "contactName": "",
   "contactPhone": "",
   "contactEmail": ""
