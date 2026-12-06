@@ -96,7 +96,9 @@ a {
   min-height: 0;
   display: block;
   color: var(--ink);
-  background: linear-gradient(180deg, #b9dbe3 0%, #dceae5 49%, #a7d0d5 49.5%, #8ab9c5 100%);
+  background:
+    linear-gradient(rgba(248, 251, 251, 0.46), rgba(248, 251, 251, 0.46)),
+    url("images/front-exterior.jpg") center 48% / cover;
 }
 
 .image-note {
