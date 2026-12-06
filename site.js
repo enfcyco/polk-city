@@ -98,7 +98,12 @@ fetch("./property.json")
     setText('[data-field="propertyType"]', property.propertyType);
     setText('[data-field="bedrooms"]', property.bedrooms ? `${property.bedrooms}` : "");
     setText('[data-field="bathrooms"]', property.bathrooms ? `${property.bathrooms}` : "");
-    setText('[data-field="squareFeet"]', property.squareFeet ? `${formatNumber(property.squareFeet)} sq ft` : "");
+    const squareFeet = property.squareFeet ? `${formatNumber(property.squareFeet)} sq ft` : "";
+    const basementSquareFeet = Number(property.finishedBasementSquareFeet);
+    const squareFeetWithBasement = squareFeet && Number.isFinite(basementSquareFeet) && basementSquareFeet > 0
+      ? `${squareFeet} (includes ${formatNumber(basementSquareFeet)} sq ft finished basement)`
+      : squareFeet;
+    setText('[data-field="squareFeet"]', squareFeetWithBasement);
     setText('[data-field="lotSize"]', property.lotSize);
     setText('[data-field="yearBuilt"]', property.yearBuilt);
     setText('[data-field="parking"]', property.parking);

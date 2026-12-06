@@ -8,7 +8,8 @@
   "propertyType": "Single-family, 2-story frame",
   "bedrooms": "4 above grade + 1 below grade",
   "bathrooms": "3 full + 1 half",
-  "squareFeet": 2332,
+  "squareFeet": 2932,
+  "finishedBasementSquareFeet": 600,
   "lotSize": "0.366 acres",
   "yearBuilt": "2007",
   "parking": "692 sq ft frame garage",
@@ -46,12 +47,12 @@
       "alt": "Exterior view of the shed"
     },
     {
-      "src": "images/assessor-property-sketch.png",
-      "alt": "County assessor sketch showing the home's footprint, garage, porches, and dimensions"
-    },
-    {
       "src": "images/location-map.png",
       "alt": "Map showing the property's location in Polk City near Saylorville Lake"
+    },
+    {
+      "src": "images/assessor-property-sketch.png",
+      "alt": "County assessor sketch showing the home's footprint, garage, porches, and dimensions"
     }
   ],
   "assessment": {
