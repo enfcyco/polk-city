@@ -1,0 +1,82 @@
+const formatNumber = (value) => {
+  const parsed = Number(value);
+  return Number.isFinite(parsed) ? parsed.toLocaleString("en-US") : value;
+};
+
+const setText = (selector, value, fallback) => {
+  document.querySelectorAll(selector).forEach((element) => {
+    element.textContent = value || fallback || element.dataset.fallback || "";
+  });
+};
+
+const renderPhotos = (photos) => {
+  const gallery = document.querySelector("[data-gallery]");
+  if (!photos.length) return;
+
+  gallery.replaceChildren();
+  photos.forEach((photo) => {
+    const image = document.createElement("img");
+    image.src = photo.src;
+    image.alt = photo.alt;
+    image.loading = "lazy";
+    gallery.append(image);
+  });
+};
+
+const renderFeatures = (features) => {
+  if (!features.length) return;
+
+  const section = document.querySelector("[data-features]");
+  const list = document.querySelector("[data-features-list]");
+  features.forEach((feature) => {
+    const item = document.createElement("li");
+    item.textContent = feature;
+    list.append(item);
+  });
+  section.hidden = false;
+};
+
+const renderContact = (property) => {
+  const link = document.querySelector("[data-contact-link]");
+  if (property.contactEmail) {
+    link.href = `mailto:${property.contactEmail}`;
+  } else if (property.contactPhone) {
+    link.href = `tel:${property.contactPhone.replace(/[^\d+]/g, "")}`;
+  } else {
+    return;
+  }
+
+  link.hidden = false;
+};
+
+fetch("./property.json")
+  .then((response) => {
+    if (!response.ok) throw new Error(`Could not load property details (${response.status}).`);
+    return response.json();
+  })
+  .then((property) => {
+    const cityState = [property.city, property.state].filter(Boolean).join(", ");
+    const fullAddress = [property.address, cityState, property.postalCode].filter(Boolean).join(", ");
+    const mapUrl = `https://maps.google.com/?q=${encodeURIComponent(fullAddress)}`;
+
+    setText('[data-field="address"]', property.address);
+    setText('[data-field="city-state"]', cityState);
+    setText('[data-field="full-address"]', fullAddress);
+    setText('[data-field="description"]', property.description);
+    setText('[data-field="status"]', property.status);
+    setText('[data-field="price"]', property.price);
+    setText('[data-field="propertyType"]', property.propertyType);
+    setText('[data-field="bedrooms"]', property.bedrooms ? `${property.bedrooms}` : "");
+    setText('[data-field="bathrooms"]', property.bathrooms ? `${property.bathrooms}` : "");
+    setText('[data-field="squareFeet"]', property.squareFeet ? `${formatNumber(property.squareFeet)} sq ft` : "");
+    setText('[data-field="lotSize"]', property.lotSize);
+    setText('[data-field="yearBuilt"]', property.yearBuilt);
+    setText('[data-field="parking"]', property.parking);
+    document.querySelector("[data-map-link]").href = mapUrl;
+    renderPhotos(property.photos || []);
+    renderFeatures(property.features || []);
+    renderContact(property);
+  })
+  .catch((error) => {
+    console.error("Unable to load property details:", error);
+  });
