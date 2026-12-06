@@ -24,8 +24,16 @@
   ],
   "photos": [
     {
+      "src": "images/street-view.png",
+      "alt": "Street-side view of the property with trees, lawn, and a driveway"
+    },
+    {
       "src": "images/assessor-property-sketch.png",
       "alt": "County assessor sketch showing the home's footprint, garage, porches, and dimensions"
+    },
+    {
+      "src": "images/location-map.png",
+      "alt": "Map showing the property's location in Polk City near Saylorville Lake"
     }
   ],
   "assessment": {

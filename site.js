@@ -45,6 +45,7 @@ const renderFeatures = (features) => {
 
 const renderContact = (property) => {
   const link = document.querySelector("[data-contact-link]");
+  const status = document.querySelector("[data-contact-status]");
   if (property.contactEmail) {
     link.href = `mailto:${property.contactEmail}`;
   } else if (property.contactPhone) {
@@ -53,6 +54,7 @@ const renderContact = (property) => {
     return;
   }
 
+  status.hidden = true;
   link.hidden = false;
 };
 
