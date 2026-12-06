@@ -48,7 +48,7 @@
       </section>
 
       <section class="details section-wrap" aria-labelledby="details-title">
-        <div class="section-label"><span>AT A GLANCE</span><span>DETAILS TO COME</span></div>
+        <div class="section-label"><span>AT A GLANCE</span><span>PROPERTY DETAILS</span></div>
         <h2 id="details-title">The details</h2>
         <dl class="facts">
           <div><dt>Listing status</dt><dd data-field="status" data-fallback="Coming soon">Coming soon</dd></div>
@@ -65,6 +65,34 @@
           <h3>Highlights</h3>
           <ul data-features-list></ul>
         </div>
+      </section>
+
+      <section class="assessment section-wrap" data-assessment hidden aria-labelledby="assessment-title">
+        <div class="section-label"><span>COUNTY RECORD</span><span>ASSESSED VALUE, NOT LIST PRICE</span></div>
+        <div class="assessment-heading">
+          <div>
+            <p class="eyebrow">Property assessment</p>
+            <h2 id="assessment-title">Value history</h2>
+          </div>
+          <p>Assessment as of <span data-assessment-as-of></span>. Taxes payable <span data-taxes-payable></span>.</p>
+        </div>
+        <div class="assessment-table-wrap">
+          <table>
+            <caption>County-assessed property values by year</caption>
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col">Land</th>
+                <th scope="col">Dwelling</th>
+                <th scope="col">Improvements</th>
+                <th scope="col">Exemption</th>
+                <th scope="col">Total</th>
+              </tr>
+            </thead>
+            <tbody data-assessment-history></tbody>
+          </table>
+        </div>
+        <a class="text-link" data-assessment-source target="_blank" rel="noreferrer">View county parcel record <span aria-hidden="true">↗</span></a>
       </section>
 
       <section class="gallery section-wrap" aria-labelledby="gallery-title">

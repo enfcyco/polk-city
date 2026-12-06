@@ -24,6 +24,7 @@ Enter the details in the matching fields in `property.json`:
 - `lotSize`, `yearBuilt`, `parking`
 - `description`, `features`, `photos`
 - `contactName`, `contactPhone`, `contactEmail`
+- `assessment`, for county-assessed value history and its source link
 
 Leave unknown fields blank until the information is confirmed. Put listing photos
 in `images/` and add them to `photos` with a path and description, for example:
@@ -34,6 +35,9 @@ in `images/` and add them to `photos` with a path and description, for example:
   "alt": "Front of the house on a sunny day"
 }
 ```
+
+The assessment section is clearly labeled as county-assessed value, not the
+asking price.
 
 The GitHub repository's Pages setting is separate from listing content. Set
 **Settings → Pages → Build and deployment → Source** to **GitHub Actions** once
