@@ -21,6 +21,7 @@ provided. To complete the listing, gather:
 Enter the details in the matching fields in `property.json`:
 
 - `status`, `price`, `propertyType`, `bedrooms`, `bathrooms`, `squareFeet`
+- `finishedBasementSquareFeet`, for finished basement area included in total interior square footage
 - `lotSize`, `yearBuilt`, `parking`
 - `description`, `features`, `photos`
 - `contactName`, `contactPhone`, `contactEmail`
