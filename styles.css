@@ -228,23 +228,6 @@ h1 {
   line-height: 1.8;
 }
 
-.lake-link {
-  display: inline-block;
-  margin-top: 1rem;
-  padding: 0.85rem 1rem;
-  border-radius: 2rem;
-  background: #087ba2;
-  color: #fff;
-  font-size: 0.78rem;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.lake-link span {
-  margin-left: 1rem;
-  color: var(--sunshine);
-}
-
 .site-footer {
   background: #fff;
 }

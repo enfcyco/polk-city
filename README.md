@@ -4,18 +4,18 @@ A GitHub Pages listing for the house at 910 Lakeview Ave, Polk City, Iowa.
 
 ## Add house details
 
-There is no website admin dashboard yet. To update the listing, edit
+There is no website admin dashboard. To update the listing, edit
 [`property.json`](property.json), then open a pull request. After the change is
 merged into `main`, GitHub Actions deploys the updated site.
 
-The current site only has the property's address. Before publishing a complete
-listing, gather whichever of these details are available:
+The price, listing status, description, and contact fields remain blank until
+provided. To complete the listing, gather:
 
 - Asking price and whether it is listed, pending, or sold
 - Bedroom and bathroom counts, interior square footage, lot size, and year built
 - Property type, garage/parking, and notable updates or features
 - A short description of the home and its neighborhood
-- Clear exterior, interior, and outdoor photos
+- Exterior, interior, and outdoor photos
 - Contact name and preferred phone number or email for inquiries
 
 Enter the details in the matching fields in `property.json`:
@@ -32,11 +32,11 @@ in `images/` and add them to `photos` with a path and description, for example:
 ```json
 {
   "src": "images/front-of-house.jpg",
-  "alt": "Front of the house on a sunny day"
+  "alt": "Front exterior view of the house"
 }
 ```
 
-The assessment section is clearly labeled as county-assessed value, not the
+The assessment section identifies county-assessed values separately from the
 asking price.
 
 The GitHub repository's Pages setting is separate from listing content. Set
