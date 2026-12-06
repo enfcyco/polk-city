@@ -36,6 +36,10 @@ in `images/` and add them to `photos` with a path and description, for example:
 }
 ```
 
+The front exterior photo is used for the page hero and link previews. When
+replacing it, update `images/front-exterior.jpg` and the 1200 × 630
+`images/social-preview.jpg` used by the Open Graph metadata in `index.html`.
+
 The assessment section identifies county-assessed values separately from the
 asking price.
 

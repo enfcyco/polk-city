@@ -30,8 +30,20 @@
   ],
   "photos": [
     {
-      "src": "images/street-view.png",
-      "alt": "Street-side view of the property with trees, lawn, and a driveway"
+      "src": "images/front-exterior.jpg",
+      "alt": "Front exterior view of the house"
+    },
+    {
+      "src": "images/rear-exterior-porch.jpg",
+      "alt": "Rear exterior view of the house and screened porch"
+    },
+    {
+      "src": "images/rear-exterior-yard.jpg",
+      "alt": "Rear exterior view of the house and yard"
+    },
+    {
+      "src": "images/shed-exterior.jpg",
+      "alt": "Exterior view of the shed"
     },
     {
       "src": "images/assessor-property-sketch.png",
