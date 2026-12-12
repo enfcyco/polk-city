@@ -59,10 +59,6 @@
       "alt": "Kitchen island and sink overlooking the basement family room"
     },
     {
-      "src": "images/bedroom.jpg",
-      "alt": "Basement bedroom with bunk beds and a window"
-    },
-    {
       "src": "images/bathroom.jpg",
       "alt": "Bathroom with a vanity, toilet, and patterned tile floor"
     },
@@ -83,6 +79,10 @@
       "alt": "Dining room with a table and sliding glass door"
     },
     {
+      "src": "images/bedroom-twin.jpg",
+      "alt": "Bedroom with a twin bed, dresser, and window"
+    },
+    {
       "src": "images/bedroom-red-accent.jpg",
       "alt": "Bedroom with red walls, a bed, and an arched window"
     },
@@ -95,12 +95,12 @@
       "alt": "Bathroom with a double vanity, toilet, bathtub, and patterned wallpaper"
     },
     {
-      "src": "images/bedroom-twin.jpg",
-      "alt": "Bedroom with a twin bed, dresser, and window"
-    },
-    {
       "src": "images/bedroom-adjustable-bed.jpg",
       "alt": "Bedroom with a large bed against a blue accent wall"
+    },
+    {
+      "src": "images/bedroom.jpg",
+      "alt": "Basement bedroom with bunk beds and a window"
     },
     {
       "src": "images/location-map.png",
