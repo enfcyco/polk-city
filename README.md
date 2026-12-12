@@ -8,8 +8,8 @@ There is no website admin dashboard. To update the listing, edit
 [`property.json`](property.json), then open a pull request. After the change is
 merged into `main`, GitHub Actions deploys the updated site.
 
-The price, listing status, description, and contact fields remain blank until
-provided. To complete the listing, gather:
+Keep unknown details blank until they are confirmed. To complete the listing,
+gather:
 
 - Asking price and whether it is listed, pending, or sold
 - Bedroom and bathroom counts, interior square footage, lot size, and year built
