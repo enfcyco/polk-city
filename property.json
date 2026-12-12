@@ -6,14 +6,14 @@
   "status": "For Sale",
   "price": "$535,000",
   "propertyType": "Single-family, 2-story frame",
-  "bedrooms": "4 above grade + 1 below grade",
+  "bedrooms": "5 total: 4 above grade + 1 in basement",
   "bathrooms": "3 full + 1 half",
   "squareFeet": 2932,
   "finishedBasementSquareFeet": 600,
   "lotSize": "0.366 acres",
   "yearBuilt": "2007",
   "parking": "3 stall 692 sq ft garage",
-  "description": "",
+  "description": "For sale in Polk City, Iowa. This two-story single-family home was built in 2007 and has 2,932 sq. ft., five bedrooms (four above grade and one in the basement), and three full bathrooms plus one half bath. The 0.366-acre lot includes a three-stall garage, screened porch, concrete patio, and shed. The home has a 600 sq. ft. finished walk-out basement and two fireplaces. The roof, air conditioning, and furnace were replaced in 2021. Kitchen appliances include a double oven, electric stove, and gas cooktop.",
   "features": [
     "Air conditioning and furnace replaced in 2021",
     "Roof replaced in 2021",
@@ -65,6 +65,14 @@
     {
       "src": "images/basement-family-room.jpg",
       "alt": "Basement family room with a fireplace, seating, and sliding glass door"
+    },
+    {
+      "src": "images/screened-porch-seating.jpg",
+      "alt": "Screened porch seating area with a sectional and table"
+    },
+    {
+      "src": "images/screened-porch-view.jpg",
+      "alt": "Screened porch with a dining table and view of the yard"
     },
     {
       "src": "images/bedroom-dresser.jpg",
