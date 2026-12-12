@@ -71,12 +71,8 @@
       "alt": "Bedroom with a bed, dresser, and doorway to an adjoining room"
     },
     {
-      "src": "images/bathroom.jpg",
-      "alt": "Bathroom with a vanity, toilet, and patterned tile floor"
-    },
-    {
-      "src": "images/bathroom-shower.jpg",
-      "alt": "Bathroom with a vanity, toilet, and shower curtain"
+      "src": "images/bedroom-wardrobe.jpg",
+      "alt": "Bedroom with a wood bed, wardrobe, and window"
     },
     {
       "src": "images/bedroom-twin.jpg",
@@ -85,10 +81,6 @@
     {
       "src": "images/bedroom-red-accent.jpg",
       "alt": "Bedroom with red walls, a bed, and an arched window"
-    },
-    {
-      "src": "images/bedroom-wardrobe.jpg",
-      "alt": "Bedroom with a wood bed, wardrobe, and window"
     },
     {
       "src": "images/bathroom-double-vanity.jpg",
@@ -101,6 +93,14 @@
     {
       "src": "images/bedroom.jpg",
       "alt": "Basement bedroom with bunk beds and a window"
+    },
+    {
+      "src": "images/bathroom.jpg",
+      "alt": "Bathroom with a vanity, toilet, and patterned tile floor"
+    },
+    {
+      "src": "images/bathroom-shower.jpg",
+      "alt": "Bathroom with a vanity, toilet, and shower curtain"
     },
     {
       "src": "images/location-map.png",
